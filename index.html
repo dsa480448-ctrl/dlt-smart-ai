@@ -1405,7 +1405,7 @@
 
     // ฟังก์ชันเรียกใช้งาน Gemini API ตรงๆ แบบง่าย รวดเร็ว ไม่ซับซ้อน
     async function callGemini(userQuery) {
-      const msgs = chatHistory.map(m => ({ role: m.role === 'model' ? 'assistant' : 'user', content: m.parts[0].text }));
+      const msgs = chatHistory.map(m => ({ role: m.role === 'model' ? 'AI' : 'user', content: m.parts[0].text }));
       msgs.push({ role: 'user', content: userQuery });
       const ctl = new AbortController();
       const tm = setTimeout(() => ctl.abort(), 45000);
