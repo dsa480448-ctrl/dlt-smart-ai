@@ -247,7 +247,7 @@
               <i class="fa-solid fa-headset" data-e="1" style="font-style:normal">🎧</i>
             </div>
             <div class="max-w-[88%] sm:max-w-[85%] bg-purple-50/80 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 rounded-2xl rounded-tl-none p-3.5 sm:p-4 text-xs sm:text-sm shadow-sm border border-purple-100 dark:border-slate-700/60">
-              <p class="font-medium text-dlt-purple dark:text-purple-300 mb-1">สวัสดีครับ ยินดีต้อนรับสู่ DLT Smart AI 🙏</p>
+              <p class="font-medium text-dlt-purple dark:text-purple-300 mb-1">สวัสดีครับ ยินดีต้อนรับสู่ DLT Wpp Smart AI 🙏</p>
               <p class="leading-relaxed text-slate-600 dark:text-slate-300">
                 ถามได้ทุกเรื่องครับ ทั้งงานขนส่งและเรื่องทั่วไป เช่น ทำ/ต่อใบขับขี่, อบรม e-Learning, ค้นหาคลินิกออกใบรับรองแพทย์, หรือตรวจภาษีรถ
               </p>
@@ -268,7 +268,7 @@
           <div class="w-1.5 h-1.5 rounded-full bg-purple-600 animate-bounce"></div>
           <div class="w-1.5 h-1.5 rounded-full bg-purple-600 animate-bounce [animation-delay:0.2s]"></div>
           <div class="w-1.5 h-1.5 rounded-full bg-purple-600 animate-bounce [animation-delay:0.4s]"></div>
-          <span class="ml-1 text-[11px]">DLT AI กำลังตรวจสอบระเบียบและเรียบเรียงคำตอบ...</span>
+          <span class="ml-1 text-[11px]">DLT Wpp AI กำลังตรวจสอบระเบียบและเรียบเรียงคำตอบ...</span>
         </div>
 
         <!-- Chat Input Form (Optimized for Mobile Keyboards) -->
@@ -1405,7 +1405,7 @@
 
     // ฟังก์ชันเรียกใช้งาน Gemini API ตรงๆ แบบง่าย รวดเร็ว ไม่ซับซ้อน
     async function callGemini(userQuery) {
-      const msgs = chatHistory.map(m => ({ role: m.role === 'model' ? 'AI' : 'user', content: m.parts[0].text }));
+      const msgs = chatHistory.map(m => ({ role: m.role === 'model' ? 'assistant' : 'user', content: m.parts[0].text }));
       msgs.push({ role: 'user', content: userQuery });
       const ctl = new AbortController();
       const tm = setTimeout(() => ctl.abort(), 45000);
